@@ -1,6 +1,6 @@
-# RoleCard Studio Wiki（v1.4.1）
+# RoleCard Studio Wiki（v1.4.2）
 
-欢迎来到 **RoleCard Studio（智能角色卡中枢）** 官方 Wiki。本文档库严格对应当前 **`v1.4.1`** 版本代码实现，覆盖从零部署、新手快速上手、全功能深度解析到外部生态集成的完整知识体系。
+欢迎来到 **RoleCard Studio（智能角色卡中枢）** 官方 Wiki。本文档库严格对应当前 **`v1.4.2`** 版本代码实现，覆盖从零部署、新手快速上手、全功能深度解析到外部生态集成的完整知识体系。
 
 ---
 
@@ -43,9 +43,9 @@
 
 | 文档 | 文件名 |
 | --- | --- |
-| 环境要求与部署指南 | [`Deployment-and-Environment`](Deployment-and-Environment) |
-| 快速入门与典型场景 | [`Quickstart-and-Workflows`](Quickstart-and-Workflows) |
-| 详细功能使用指南 | [`User-Guide`](User-Guide) |
-| 配置项、代理、通知与安全 | [`Configuration-and-Security`](Configuration-and-Security) |
-| 开放生态：MCP、插件与 API | [`Ecosystem-API-MCP-Plugins`](Ecosystem-API-MCP-Plugins) |
-| 常见问题与注意事项 | [`FAQ-and-Troubleshooting`](FAQ-and-Troubleshooting) |
+| 环境要求与部署指南 | [`Deployment-and-Environment.md`](Deployment-and-Environment) |
+| 快速入门与典型场景 | [`Quickstart-and-Workflows.md`](Quickstart-and-Workflows) |
+| 详细功能使用指南 | [`User-Guide.md`](User-Guide) |
+| 配置项、代理、通知与安全 | [`Configuration-and-Security.md`](Configuration-and-Security) |
+| 开放生态：MCP、插件与 API | [`Ecosystem-API-MCP-Plugins.md`](Ecosystem-API-MCP-Plugins) |
+| 常见问题与注意事项 | [`FAQ-and-Troubleshooting.md`](FAQ-and-Troubleshooting) |
